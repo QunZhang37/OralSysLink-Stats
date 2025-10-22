@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oslink"
+version = "0.1.0"
+description = "Statistical analysis of systemic–oral health links"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Your Name"}]
+dependencies = []
+
+[tool.ruff]
+line-length = 100
